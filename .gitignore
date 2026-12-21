@@ -1,2 +1,5 @@
 # Ignore test script file
 test_script.py
+
+# Python bytecode from the hugo-cli scripts
+__pycache__/
