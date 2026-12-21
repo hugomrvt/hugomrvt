@@ -1,0 +1,68 @@
+# Rebuilds the SVGs of the profile README from hugo-cli/.
+#
+# grid.py reads the last year of contributions from the GraphQL API into
+# hugo-cli/contributions.json, then draws the grid. build.py and links.py
+# redraw the card and the buttons, so a change to the tokens or the font
+# reaches every SVG in the same commit.
+name: Update profile assets
+
+on:
+  schedule:
+    # Every day at 05:17 UTC, before the articles workflow.
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  # Rebuild as soon as the session, the tokens, the font or a script changes.
+  # Commits made by this workflow do not trigger it again.
+  push:
+    branches: [main]
+    paths:
+      - 'hugo-cli/**'
+      - '.github/workflows/profile-assets.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r hugo-cli/requirements.txt
+
+      - name: Fetch contributions and draw the grid
+        env:
+          # The built-in token covers public contributions. To count private
+          # ones, add a CONTRIB_TOKEN secret (classic PAT with read:user) and
+          # turn on "Private contributions" in your GitHub profile settings.
+          GITHUB_TOKEN: ${{ secrets.CONTRIB_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python hugo-cli/grid.py --fetch
+
+      - name: Draw the card and the link buttons
+        run: |
+          python hugo-cli/build.py
+          python hugo-cli/links.py
+
+      - name: Commit
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add hugo-cli
+          git diff --staged --quiet && exit 0
+          git commit -m "Update profile assets"
+          # The articles workflow also commits to main.
+          git pull --rebase --autostash origin main
+          git push
