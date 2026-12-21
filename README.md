@@ -7,14 +7,14 @@
 
 <p><a href="https://hugo.mourlev.at"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/site-dark.svg"><img alt="Website, hugo.mourlev.at" src="hugo-cli/links/site-light.svg" width="25%"></picture></a><a href="https://linkedin.com/in/hugomrvt"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/linkedin-dark.svg"><img alt="LinkedIn, in/hugomrvt" src="hugo-cli/links/linkedin-light.svg" width="25%"></picture></a><a href="https://genairadar.substack.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/radar-dark.svg"><img alt="GenAI Radar newsletter, genairadar.substack.com" src="hugo-cli/links/radar-light.svg" width="25%"></picture></a><a href="https://stories.mrvt.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/stories-dark.svg"><img alt="Stories, stories.mrvt.io" src="hugo-cli/links/stories-light.svg" width="25%"></picture></a></p>
 
-Chief Design Officer at [Michelin](https://github.com/michelin). I lead UXDC, the UX, Design & Content Factory, a team of 60+ designers in Lyon, Pune, Clermont-Ferrand, Greenville and Shanghai. On my own time, I build small products with generative AI and write about what it changes in design work.
+Chief Design Officer at [Michelin](https://github.com/michelin), where I lead the UX, Design & Content Factory, a team of 60+ designers across Lyon, Pune, Clermont-Ferrand, Greenville and Shanghai. In my spare time, I build products, write and speak about how the practice of design is changing.
 
 ## What I work on
 
 - **Design at scale.** Team organization, design ops and GenAI workflows across the Group's digital products.
 - **Design systems.** The Michelin Design System, design tokens (DTCG, Style Dictionary, Figma Variables) and MCP servers for agentic workflows.
 - **Product building.** Native apps, web libraries and agent setups, from first prototype to public release.
-- **Writing.** [GenAI Radar](https://genairadar.substack.com/), a newsletter on AI, design and product, and [Stories](https://stories.mrvt.io/) on design leadership and design systems.
+- **Writing.** [GenAI Radar](https://genairadar.co/), a newsletter on AI, design and product, and [Stories](https://stories.mrvt.io/) on design leadership and design systems.
 
 ## Recent projects
 
