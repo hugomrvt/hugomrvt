@@ -1,54 +1,42 @@
-
 <a href="https://hugo.mourlev.at">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="hugo-cli/card-dark.svg">
-    <img alt="HUGO.CLI terminal running /welcome. Hugo Mourlevat, Chief Design Officer at Michelin Group, 12+ years in design, 6 talks, 5 articles." src="hugo-cli/card-light.svg" width="100%">
+    <img alt="HUGO.CLI terminal running /welcome. Hugo Mourlevat, Chief Design Officer at Michelin Group, 12+ years in design, speaker, writer." src="hugo-cli/card-light.svg" width="100%">
   </picture>
 </a>
 
-# Hugo Mourlevat
-**Chief Design Officer at [Michelin](https://github.com/michelin) & (AI) Product Builder**
+<p><a href="https://hugo.mourlev.at"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/site-dark.svg"><img alt="Website, hugo.mourlev.at" src="hugo-cli/links/site-light.svg" width="25%"></picture></a><a href="https://linkedin.com/in/hugomrvt"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/linkedin-dark.svg"><img alt="LinkedIn, in/hugomrvt" src="hugo-cli/links/linkedin-light.svg" width="25%"></picture></a><a href="https://genairadar.co/"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/radar-dark.svg"><img alt="GenAI Radar newsletter, genairadar.co" src="hugo-cli/links/radar-light.svg" width="25%"></picture></a><a href="https://stories.mrvt.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/stories-dark.svg"><img alt="Stories, stories.mrvt.io" src="hugo-cli/links/stories-light.svg" width="25%"></picture></a></p>
 
-> 👋🏽 Welcome to my GitHub profile! I'm a passionate (AI) Product Builder & Design Experience leader who ships projects and explores GenAI possibilities, creating meaningful digital experiences that blend human-centered design with artificial intelligence to solve real-world problems.
+Chief Design Officer at [Michelin](https://github.com/michelin), where I lead the UX, Design & Content Factory, a team of 60+ designers across Lyon, Pune, Clermont-Ferrand, Greenville and Shanghai. In my spare time, I build products, write and speak about how the practice of design is changing.
 
-## What i do
-- 🤖 **AI-Enhanced Design Leadership**: Scaling design teams at Michelin through GenAI workflows and intelligent tool sourcing
-- ⚡ **Generative product development**: Building next-gen applications that blend traditional coding with AI-powered creation
-- 🎨 **Agentic Design Systems**: Crafting scalable experiences using AI-generated components and automated design tokens
-- 🚀 **(AI) Product Building Stack**: **[Up-to-date Stack]([https://github.com/hugomrvt/vacaygen](https://mrvt.link/radar-genAI))** tools that revolutionize how i ship digital products
+## What I work on
+
+- **Design at scale.** Team organization, design ops and GenAI workflows across the Group's digital products.
+- **Design systems.** The Michelin Design System, design tokens (DTCG, Style Dictionary, Figma Variables) and MCP servers for agentic workflows.
+- **Product building.** Native apps, web libraries and agent setups, from first prototype to public release.
+- **Writing.** [GenAI Radar](https://genairadar.co/), a newsletter on AI, design and product, and [Stories](https://stories.mrvt.io/) on design leadership and design systems.
 
 ## Recent projects
-- **[GenAI Radar](https://genairadar.co)** - GenAI Radar explores how generative AI transforms creative work, with practical analysis and real-world insights from a Design Leader & Crafter.
-- **[VacayGen](https://github.com/hugomrvt/vacaygen)** - AI-powered vacation message generator for professionals
-- **[MRVT TimeSpot](https://github.com/hugomrvt/mrvt-timespot)** - Modern world clock with real-time updates
-- **[Not A Robot Design](https://github.com/hugomrvt/not-a-robot-design)** - Captcha challenge for Designer
 
-## ✦ Latest articles
+- **[Focale](https://github.com/hugomrvt/Focale)** · Native macOS photo editor for portraits, film color and print textures. Depth estimation and upscaling run on your Mac. Swift 6, MIT.
+- **[Swarm Troopers](https://github.com/hugomrvt/swarmtroopers)** · A swarm of named cursor agents that builds the page you already have, in front of the reader. No runtime dependencies, available on [npm](https://www.npmjs.com/package/swarmtroopers).
+- **[GenAI Radar](https://genairadar.co)** · How generative AI changes design and creative work, with analysis and experiments from practice.
+
+## Latest articles
+
 <!-- LATEST_ARTICLES_START -->
-| | Title | Date |
-|----------|-------|------|
-| <img alt="Medium" src="https://www.google.com/s2/favicons?domain=medium.com&sz=20" height="20" width="20"/> Medium | [Powered by AI, driven by content: how content shapes the new product surfaces](https://hugomrvt.medium.com/powered-by-ai-driven-by-content-how-content-shapes-the-new-product-surfaces-0e3dbed4159d?source=rss-1d7eddbc4946------2) | 18/05/2026 |
-| <img alt="Medium" src="https://www.google.com/s2/favicons?domain=medium.com&sz=20" height="20" width="20"/> Medium | [From shadow IT to shadow engineering: When employees stop using software and start shipping it](https://loop.genairadar.co/from-shadow-it-to-shadow-engineering-when-employees-stop-using-software-and-start-shipping-it-fd8ad8aa5bee?source=rss-1d7eddbc4946------2) | 07/05/2026 |
-| <img alt="Medium" src="https://www.google.com/s2/favicons?domain=medium.com&sz=20" height="20" width="20"/> Medium | [Build the roadmap, lose the product: capture patterns in OpenClaw’s open-source ecosystem](https://loop.genairadar.co/build-the-roadmap-lose-the-product-capture-patterns-in-openclaws-open-source-ecosystem-4eebc9590dc1?source=rss-1d7eddbc4946------2) | 12/03/2026 |
-| <img alt="Medium" src="https://www.google.com/s2/favicons?domain=medium.com&sz=20" height="20" width="20"/> Medium | [Aligned but unfit: What happens when AI agents get real tools and no judgment](https://loop.genairadar.co/aligned-but-unfit-what-happens-when-ai-agents-get-real-tools-and-no-judgment-31f39823c472?source=rss-1d7eddbc4946------2) | 07/03/2026 |
-| <img alt="Medium" src="https://www.google.com/s2/favicons?domain=medium.com&sz=20" height="20" width="20"/> Medium | [AI as a new territory for brand expression, beyond technology](https://loop.genairadar.co/ai-as-a-new-territory-for-brand-expression-beyond-technology-07403706a9b6?source=rss-1d7eddbc4946------2) | 14/01/2026 |
+- [Powered by AI, driven by content: how content shapes the new product surfaces](https://hugomrvt.medium.com/powered-by-ai-driven-by-content-how-content-shapes-the-new-product-surfaces-0e3dbed4159d)<br><sub>Medium · 18 May 2026</sub>
+- [From shadow IT to shadow engineering: When employees stop using software and start shipping it](https://loop.genairadar.co/from-shadow-it-to-shadow-engineering-when-employees-stop-using-software-and-start-shipping-it-fd8ad8aa5bee)<br><sub>Medium · 7 May 2026</sub>
+- [Build the roadmap, lose the product: capture patterns in OpenClaw’s open-source ecosystem](https://loop.genairadar.co/build-the-roadmap-lose-the-product-capture-patterns-in-openclaws-open-source-ecosystem-4eebc9590dc1)<br><sub>Medium · 12 Mar 2026</sub>
+- [Aligned but unfit: What happens when AI agents get real tools and no judgment](https://loop.genairadar.co/aligned-but-unfit-what-happens-when-ai-agents-get-real-tools-and-no-judgment-31f39823c472)<br><sub>Medium · 7 Mar 2026</sub>
+- [AI as a new territory for brand expression, beyond technology](https://loop.genairadar.co/ai-as-a-new-territory-for-brand-expression-beyond-technology-07403706a9b6)<br><sub>Medium · 14 Jan 2026</sub>
 <!-- LATEST_ARTICLES_END -->
 
-## Stack
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+## Activity
 
-## ✦ Connect with me
-- **Website**: [👨🏾‍💻.to](https://xn--pn8htg0i.to)
-- **Stories**: [stories.mrvt.io](https://stories.mrvt.io/) — Thoughts and experiences on design leadership, design systems, AI for designer
-- **GenAI Radar**: [genairadar.substack.com](https://genairadar.substack.com/) — Exploration & knowledge sharing about GenAI associed Tools
-- **Linkedin**: [@hugomrvt](https://linkedin.com/in/hugomrvt)
-- **Want to work with me ?**: [Malt ✳︎ profil](https://mrvt.link/mission-malt)
-- **Location**: Lyon, France 🇫🇷
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="hugo-cli/grid-dark.svg">
+  <img alt="Contribution graph of the last 12 months, printed week by week in the HUGO.CLI style." src="hugo-cli/grid-light.svg" width="100%">
+</picture>
 
-## ✦ GitHub stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hugomrvt&show_icons=true&theme=dark)
-
----
-<div align="center">
-"Design is not just what it looks like and feels like. Design is how it works." - Steve Jobs
-</div>
+<sub>Based in Lyon, France. I take on a few independent missions under MRVT, through [Malt](https://mrvt.link/mission-malt).</sub>

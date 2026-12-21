@@ -16,6 +16,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Set up Python 3.11
         uses: actions/setup-python@v4
         with:
@@ -279,10 +281,11 @@ jobs:
               with open(path, 'w', encoding='utf-8') as f:
                   f.write(content)
 
-          def format_table_row(title, link, date):
-              platform, logo = detect_platform_logo(link)
-              date_str = date.strftime('%d/%m/%Y')
-              return f"| {logo} {platform} | [{title}]({link}) | {date_str} |"
+          def format_list_item(title, link, date):
+              platform, _ = detect_platform_logo(link)
+              clean_link = link.split('?')[0]          # drop the RSS tracking parameters
+              date_str = f"{date.day} {date.strftime('%b %Y')}"
+              return f"- [{title}]({clean_link})<br><sub>{platform} · {date_str}</sub>"
 
           def replace_between_markers(content, start_marker, end_marker, new_block):
               start_idx = content.find(start_marker)
@@ -307,10 +310,8 @@ jobs:
                   print("WARNING: 0 articles fetched — README left unchanged to avoid data loss.")
                   return
 
-              # format table
-              lines = ['| | Title | Date |', '|----------|-------|------|']
-              for it in latest:
-                  lines.append(format_table_row(it['title'], it['link'], it['date']))
+              # format list
+              lines = [format_list_item(it['title'], it['link'], it['date']) for it in latest]
               block = "\n".join(lines)
 
               readme = read_readme()
@@ -330,4 +331,8 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update recent posts" && git push)
+          git diff --quiet && git diff --staged --quiet && exit 0
+          git commit -m "Update recent posts"
+          # The contribution grid workflow also commits to main.
+          git pull --rebase --autostash origin main
+          git push
