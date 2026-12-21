@@ -1,11 +1,11 @@
 <a href="https://hugo.mourlev.at">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="hugo-cli/card-dark.svg">
-    <img alt="HUGO.CLI terminal running /welcome. Hugo Mourlevat, Chief Design Officer at Michelin Group, 12+ years in design, 6 talks, 5 articles." src="hugo-cli/card-light.svg" width="100%">
+    <img alt="HUGO.CLI terminal running /welcome. Hugo Mourlevat, Chief Design Officer at Michelin Group, 12+ years in design, speaker, writer." src="hugo-cli/card-light.svg" width="100%">
   </picture>
 </a>
 
-<p><a href="https://hugo.mourlev.at"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/site-dark.svg"><img alt="Website, hugo.mourlev.at" src="hugo-cli/links/site-light.svg" width="25%"></picture></a><a href="https://linkedin.com/in/hugomrvt"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/linkedin-dark.svg"><img alt="LinkedIn, in/hugomrvt" src="hugo-cli/links/linkedin-light.svg" width="25%"></picture></a><a href="https://genairadar.substack.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/radar-dark.svg"><img alt="GenAI Radar newsletter, genairadar.substack.com" src="hugo-cli/links/radar-light.svg" width="25%"></picture></a><a href="https://stories.mrvt.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/stories-dark.svg"><img alt="Stories, stories.mrvt.io" src="hugo-cli/links/stories-light.svg" width="25%"></picture></a></p>
+<p><a href="https://hugo.mourlev.at"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/site-dark.svg"><img alt="Website, hugo.mourlev.at" src="hugo-cli/links/site-light.svg" width="25%"></picture></a><a href="https://linkedin.com/in/hugomrvt"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/linkedin-dark.svg"><img alt="LinkedIn, in/hugomrvt" src="hugo-cli/links/linkedin-light.svg" width="25%"></picture></a><a href="https://genairadar.co/"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/radar-dark.svg"><img alt="GenAI Radar newsletter, genairadar.co" src="hugo-cli/links/radar-light.svg" width="25%"></picture></a><a href="https://stories.mrvt.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="hugo-cli/links/stories-dark.svg"><img alt="Stories, stories.mrvt.io" src="hugo-cli/links/stories-light.svg" width="25%"></picture></a></p>
 
 Chief Design Officer at [Michelin](https://github.com/michelin), where I lead the UX, Design & Content Factory, a team of 60+ designers across Lyon, Pune, Clermont-Ferrand, Greenville and Shanghai. In my spare time, I build products, write and speak about how the practice of design is changing.
 
