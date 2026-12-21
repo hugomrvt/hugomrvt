@@ -24,7 +24,7 @@ from build import CELL, FONT, HERE, W, Glyphs, load_tokens, n, run
 LINKS = [
     ("site", "/site", "hugo.mourlev.at"),
     ("linkedin", "/linkedin", "in/hugomrvt"),
-    ("radar", "/radar", "genairadar.substack.com"),
+    ("radar", "/radar", "genairadar.co"),
     ("stories", "/stories", "stories.mrvt.io"),
 ]
 
