@@ -25,11 +25,11 @@ Chief Design Officer at [Michelin](https://github.com/michelin), where I lead th
 ## Latest articles
 
 <!-- LATEST_ARTICLES_START -->
+- [We mapped a fly’s brain. The internet treated it as hardware.](https://loop.genairadar.co/we-mapped-a-flys-brain-the-internet-treated-it-as-hardware-048c5e51e5d3)<br><sub>Medium · 13 Sep 2026</sub>
+- [Meta paid two billion dollars for a company that never fully left China.](https://loop.genairadar.co/meta-paid-two-billion-dollars-for-a-company-that-never-fully-left-china-66a35da55ce7)<br><sub>Medium · 12 Aug 2026</sub>
 - [Powered by AI, driven by content: how content shapes the new product surfaces](https://hugomrvt.medium.com/powered-by-ai-driven-by-content-how-content-shapes-the-new-product-surfaces-0e3dbed4159d)<br><sub>Medium · 18 May 2026</sub>
 - [From shadow IT to shadow engineering: When employees stop using software and start shipping it](https://loop.genairadar.co/from-shadow-it-to-shadow-engineering-when-employees-stop-using-software-and-start-shipping-it-fd8ad8aa5bee)<br><sub>Medium · 7 May 2026</sub>
 - [Build the roadmap, lose the product: capture patterns in OpenClaw’s open-source ecosystem](https://loop.genairadar.co/build-the-roadmap-lose-the-product-capture-patterns-in-openclaws-open-source-ecosystem-4eebc9590dc1)<br><sub>Medium · 12 Mar 2026</sub>
-- [Aligned but unfit: What happens when AI agents get real tools and no judgment](https://loop.genairadar.co/aligned-but-unfit-what-happens-when-ai-agents-get-real-tools-and-no-judgment-31f39823c472)<br><sub>Medium · 7 Mar 2026</sub>
-- [AI as a new territory for brand expression, beyond technology](https://loop.genairadar.co/ai-as-a-new-territory-for-brand-expression-beyond-technology-07403706a9b6)<br><sub>Medium · 14 Jan 2026</sub>
 <!-- LATEST_ARTICLES_END -->
 
 ## Activity
